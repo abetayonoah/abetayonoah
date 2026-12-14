@@ -6,17 +6,19 @@
 
 # Hi, I'm Tayo Abe 👋
 
-🎓 **MSc Data Analytics Candidate** | University of Niagara Falls Canada *(Expected Graduation: October 2026)*
+🎓 **Master of Data Analytics (MDA)** | University of Niagara Falls Canada
 
 📍 Niagara Falls, Ontario, Canada
 
 📊 **Data Analyst | Business Intelligence Analyst | Turning Data into Business Insights**
 
-I am a Data Analytics graduate student with hands-on experience delivering end-to-end analytics solutions across business intelligence, machine learning, data visualization, predictive analytics, and big data. I enjoy transforming raw data into actionable insights that help organizations make informed decisions and improve business performance.
+I am a Data Analytics professional with a Master's degree in Data Analytics and hands-on project experience in business intelligence, machine learning, data visualization, predictive analytics, and big data.
 
-My portfolio includes real-world projects involving Python, SQL, Power BI, Tableau, Apache Spark, Streamlit, TensorFlow, and R, covering domains such as public safety, retail analytics, healthcare, marketing, finance, and sales forecasting.
+I specialize in transforming complex datasets into actionable insights that support informed decision-making, operational efficiency, and business performance.
 
-I am currently seeking opportunities as a **Data Analyst**, **Business Intelligence Analyst**, or **Junior Data Scientist**, where I can combine analytical thinking with technical skills to solve business problems.
+My portfolio showcases projects involving Python, SQL, Power BI, Tableau, Apache Spark, Streamlit, TensorFlow, and R across public safety, retail, healthcare, marketing, finance, and sales forecasting.
+
+I am currently open to opportunities as a **Data Analyst, Business Intelligence Analyst, Business Data Analyst, Reporting Analyst, or Junior Data Scientist**.
 
 ---
 
