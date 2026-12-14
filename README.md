@@ -24,47 +24,65 @@ I am currently open to opportunities as a **Data Analyst, Business Intelligence 
 
 # 🚀 Technical Skills
 
-### Programming & Query Languages
-
+### 💻 Programming & Query Languages
 - Python
 - SQL
 - R
 
-### Data Analysis & Visualization
-
+### 📊 Business Intelligence & Reporting
 - Power BI
 - Tableau
 - Microsoft Excel
+- DAX (Data Analysis Expressions)
+- Power Query
+- Interactive Dashboard Development
+- KPI Reporting & Business Performance Analysis
+
+### 📈 Data Analysis & Visualization
+- Pandas
+- NumPy
 - Matplotlib
 - Seaborn
 - Streamlit
+- Exploratory Data Analysis (EDA)
+- Data Cleaning & Transformation
+- Statistical Analysis
+- Data Wrangling
 
-### Machine Learning & AI
-
+### 🤖 Machine Learning & AI
 - Scikit-learn
 - TensorFlow
 - Keras
-- Classification
-- Regression
+- Classification & Regression
 - Clustering
 - Neural Networks
+- Natural Language Processing (NLP)
+- Sentiment Analysis
+- Recommendation Systems
+- Predictive Analytics
+- Model Evaluation & Hyperparameter Tuning
 
-### Big Data & Cloud
-
+### ☁️ Big Data & Data Engineering
 - Apache Spark
+- PySpark
 - Databricks
+- ETL Processes
+- Data Warehousing
 
-### Databases
-
+### 🗄️ Databases & Database Management
 - MySQL
 - SQL Server
+- Relational Database Design
+- SQL Joins, CTEs & Window Functions
+- Database Normalization
 
-### Tools
-
-- Git
-- GitHub
+### 🛠️ Development Tools & Methodologies
+- Git & GitHub
 - Jupyter Notebook
-- VS Code
+- Visual Studio Code
+- Pytest
+- Agile & Scrum
+
 
 ---
 
