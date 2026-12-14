@@ -84,45 +84,97 @@ I am currently open to opportunities as a **Data Analyst, Business Intelligence 
 - Agile & Scrum
 
 
+
 ---
 
 # 📂 Featured Projects
 
 ## 📊 Toronto Crime Indicators Analytics Tool
 
-Interactive Streamlit application for analyzing crime trends, police division activity, and premises distribution to support public safety decision-making.
+Interactive analytics application designed to explore Toronto crime trends, police division activity, and premises distribution to support data-driven public safety decision-making.
+
+**Technologies:** Python, Pandas, Streamlit, Pytest, Git
+
+**Key Features:**
+- Interactive crime analytics dashboard
+- Exploratory data analysis and trend visualization
+- Police division and premises analysis
+- Automated software testing
+
+🔗 [View Repository](https://github.com/abetayonoah/toronto-crime-indicators-analytics-tool)
 
 ---
 
-## 🤖 Health Risk Prediction using Neural Networks
+## 📉 Sales Forecasting & Business Intelligence Dashboard
 
-Deep learning model developed using TensorFlow and Keras to predict patient health risks from clinical data.
+Business Intelligence project designed to analyze sales performance, forecast future trends, and monitor key business performance indicators.
 
----
+**Technologies:** Power BI
 
-## ☁️ Amazon Fine Food Reviews Analytics
+**Business Value:**
+- Sales performance monitoring
+- Revenue trend analysis
+- Sales forecasting
+- Data-driven business decision-making
 
-Large-scale big data analytics project using Apache Spark and Databricks to analyse over 568,000 customer reviews and generate business insights.
-
----
-
-## 📈 Retail Customer Insights & Predictive Analytics
-
-Machine learning project applying customer segmentation and predictive analytics to identify customer groups and support marketing strategies.
+🔗 [View Repository](https://github.com/abetayonoah/sales-forecasting-powerbi-dashboard)
 
 ---
 
-## 📱 Smartphone Market Analysis Dashboard
+## 💳 Credit Default Prediction using Machine Learning
 
-Interactive Power BI dashboard providing insights into smartphone market performance, trends, and business metrics.
+Predictive analytics project focused on identifying customers at risk of credit default and supporting informed financial risk management decisions.
+
+**Technologies:** Python, SQL, Scikit-learn, Tableau
+
+**Key Features:**
+- Data preprocessing and exploratory analysis
+- Logistic Regression and Random Forest models
+- Predictive model performance evaluation
+- Credit risk analysis and visualization
+
+🔗 [View Repository](https://github.com/abetayonoah/credit-default-prediction-machine-learning)
 
 ---
 
-## 📉 Sales Forecasting Dashboard
+## 🗄️ Intelligent Educational Database System
 
-Business Intelligence dashboard developed in Power BI for forecasting sales performance and monitoring key performance indicators.
+Database management project focused on organizing educational information and supporting efficient data retrieval and institutional reporting.
+
+**Focus Areas:**
+- Database management
+- SQL querying
+- Educational data analysis
+- Structured data organization
+
+🔗 [View Repository](https://github.com/abetayonoah/intelligent-educational-database-system)
 
 ---
+
+## 🎯 Customer Segmentation & Marketing Analytics
+
+Marketing analytics project applying unsupervised machine learning to identify distinct customer groups based on financial behavior and support targeted marketing strategies.
+
+**Technologies:** R, K-Means Clustering
+
+**Business Value:**
+- Customer behavior analysis
+- Identification of customer segments
+- Targeted marketing recommendations
+- Data-driven customer strategies
+
+🔗 [View Repository](https://github.com/abetayonoah/customer-segmentation-marketing-analytics)
+
+---
+
+## 🧠 Generative AI Dependency Research
+
+Research project exploring dependency on generative artificial intelligence through data analysis.
+
+🔗 [View Repository](https://github.com/abetayonoah/generative-ai-dependency-research)
+
+---
+
 
 # 🌱 Currently Working On
 
